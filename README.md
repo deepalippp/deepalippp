@@ -1,4 +1,4 @@
-- 👋 Hi, I’m deepa_mounika
+- 👋 Hi, I’m Mouna_Priya
 - 👀 I’m interested in playing badminton
 - 🌱 I’m currently learning SQL/Python
 - 💞️ I’m looking to collaborate on EXCEL/POWERBI
